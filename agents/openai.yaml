@@ -1,0 +1,8 @@
+interface:
+  display_name: "Allegro 制造候选审查"
+  short_description: "核对 PCB 制造包、CAM 证据与人工放行边界"
+  brand_color: "#006B5E"
+  default_prompt: "Use $allegro-manufacturing-release-skill to audit this Allegro manufacturing candidate and keep CAM review separate from production approval."
+policy:
+  allow_implicit_invocation: true
+

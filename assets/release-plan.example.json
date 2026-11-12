@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "candidate_id": "BOARD-A-REV-A-CANDIDATE-01",
+  "groups": {
+    "source": ["source/board.brd"],
+    "artwork": [
+      "fabrication/top.art",
+      "fabrication/bottom.art",
+      "fabrication/outline.art"
+    ],
+    "drill": ["fabrication/plated.drl"],
+    "assembly": [
+      "assembly/bom.csv",
+      "assembly/pick-place.csv"
+    ]
+  }
+}
+
